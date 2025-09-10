@@ -1,0 +1,10 @@
+12:56:38 **** Incremental Build of configuration Debug for project EXTI ****
+make -j12 all 
+arm-none-eabi-size  EXTI.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8020	     12	   1580	   9612	   258c	EXTI.elf
+Finished building: default.size.stdout
+ 
+
+12:56:38 Build Finished. 0 errors, 0 warnings. (took 188ms)
+

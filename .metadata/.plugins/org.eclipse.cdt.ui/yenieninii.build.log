@@ -1,0 +1,10 @@
+13:10:26 **** Incremental Build of configuration Debug for project yenieninii ****
+make -j12 all 
+arm-none-eabi-size  yenieninii.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17904	     16	   1784	  19704	   4cf8	yenieninii.elf
+Finished building: default.size.stdout
+ 
+
+13:10:26 Build Finished. 0 errors, 0 warnings. (took 194ms)
+

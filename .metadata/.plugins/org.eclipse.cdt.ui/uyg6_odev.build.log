@@ -1,0 +1,10 @@
+13:20:13 **** Incremental Build of configuration Debug for project uyg6_odev ****
+make -j12 all 
+arm-none-eabi-size  uyg6_odev.elf 
+   text	   data	    bss	    dec	    hex	filename
+  17428	     12	   1724	  19164	   4adc	uyg6_odev.elf
+Finished building: default.size.stdout
+ 
+
+13:20:14 Build Finished. 0 errors, 0 warnings. (took 189ms)
+
